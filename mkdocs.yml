@@ -1,0 +1,14 @@
+site_name: russlan's compendium
+theme:
+  name: moonstone
+extra:
+  homepage: false
+  links: []
+  social: []
+nav:
+  - home: index.md
+  - about: about.md
+  - guides:
+    - ap chem: apchem.md
+    - ap world: apworld.md
+    - algebra II: algebra2.md
